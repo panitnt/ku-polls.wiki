@@ -48,8 +48,7 @@
 * Github as source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
 * Github Project for backlog, tasks, and work management.
-* Pydev IDE (Eclipse) for coding.
-* <em>Add your own technology & tools. You should update this during the project if you add/change your tools.</em>
+* Visual Studio Code for coding.
 
 # Open Issues
 
