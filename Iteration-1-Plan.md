@@ -3,12 +3,11 @@
 
 ## Features to implement
 
-* Display a list of poll questions
-* Visitor can select a poll and submit vote for a choice. His vote is added to the total.
-* Visitor can see total votes for each choice in a poll
-* A Poll has a start date & is visible only on and after this date
-* Administrator can add or modify poll questions and choices
-
+1. Display a list of poll questions
+2. Visitor can select a poll and submit vote for a choice. His vote is added to the total.
+3. Visitor can see total votes for each choice in a poll
+4. A Poll has a start date & is visible only on and after this date
+5. Administrator can add or modify poll questions and choices
 
 
 ## Milestone (at least one)
