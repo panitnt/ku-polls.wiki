@@ -1,5 +1,5 @@
 ## Goal
-
+A web app that allows visitors to vote on poll questions and see results. The application correctly displays the number of votes for each choice in the selected poll question. The results of the analysis are consistent across restarts of the application.
 
 ## Features to implement
 
