@@ -13,5 +13,10 @@
 ## Milestone (at least one)
 
 
+* Application displays a list of active polls and allows voting on each poll.
+* Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+
+
+
 ## Acceptance Criteria
 
