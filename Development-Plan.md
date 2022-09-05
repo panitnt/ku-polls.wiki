@@ -50,8 +50,6 @@
 * Github Project for backlog, tasks, and work management.
 * Visual Studio Code for coding.
 
-# Open Issues
-
 
 
 
