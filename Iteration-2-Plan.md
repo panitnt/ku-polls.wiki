@@ -12,5 +12,8 @@
 9. Improve formatting of poll detail and poll results page. Layout things in columns.
 
 ## Milestone
+* The poll's end date is enforced.
+* From any page, the user can easily return to the polls list. It is not necessary to use the browser's "Back" button.
+* If a URL for an unpublished poll is entered, the user is taken to the polls list page.
 
 ## Acceptance Criteria
