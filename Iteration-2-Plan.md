@@ -18,3 +18,10 @@ This iteration's goal is to improve the navigation and page layout, add an end d
 * If a URL for an unpublished poll is entered, the user is taken to the polls list page.
 
 ## Acceptance Criteria
+1. Question has end_date attribute ,has is_published and can_vote methods.
+2. Writing all unittest that can run pass all.
+3. Redirect to the polls index page and show an error message on the page when voting is not allowed.
+4. Redirect base URL to http://localhost:port/polls/.
+5. Users can visit results without voting.
+6. Add Back to List of Polls in detail and results page.
+7. Create .env file that have externalize configuration data.
