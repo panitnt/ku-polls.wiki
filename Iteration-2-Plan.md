@@ -1,4 +1,5 @@
 ## Goal
+This iteration's goal is to improve the navigation and page layout, add an end date for a poll, and add some useful methods so that views can query a poll using methods rather than directly testing attributes. Another goal is to externalize configuration data for increased security and portability.
 
 ## Features to implement
 1. This poll has an end date. If end date, vote are not allowed.
