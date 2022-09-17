@@ -9,5 +9,7 @@
 6. Provide poll sample data and instructions on how to import it.
 
 ## Milestone
+* Users can sign in and out.
+* Users who are logged in can vote, but they are limited to one vote per poll. A user may change his or her vote in a poll.
 
 ## Acceptance Criteria
