@@ -1,4 +1,5 @@
 ## Goal
+This iteration's goal is to create an app that others can install and run. Even though not everything in the Vision Statement has been implemented, KU Polls has useful functionality after Iteration 3.
 
 ## Features to implement
 1. Create data fixtures for user and poll data so that an installer can recreate the database and polls using any database.
